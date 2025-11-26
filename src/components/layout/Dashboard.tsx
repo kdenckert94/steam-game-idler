@@ -13,6 +13,7 @@ import CustomList from '@/components/customlists/CustomList'
 import FreeGamesList from '@/components/gameslist/FreeGamesList'
 import GamesList from '@/components/gameslist/GamesList'
 import IdlingGamesList from '@/components/gameslist/IdlingGamesList'
+import BulkAppIdIdle from '@/components/gameslist/BulkAppIdIdle'
 import Settings from '@/components/settings/Settings'
 import TradingCardsList from '@/components/trading-cards/TradingCardsList'
 import Header from '@/components/ui/header/Header'
@@ -51,6 +52,8 @@ export default function Dashboard(): ReactElement {
         return <TradingCardsList />
       case 'chat':
         return <ChatBox />
+      case 'bulk-appid-idle':
+        return <BulkAppIdIdle />
       default:
         return <GamesList />
     }

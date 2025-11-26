@@ -10,6 +10,7 @@ export type ActivePageType =
   | `customlists/${string}`
   | 'tradingCards'
   | 'chat'
+  | 'bulk-appid-idle'
 export type CurrentTabType = 'achievements' | 'statistics'
 export type CurrentSettingsTabType =
   | 'general'

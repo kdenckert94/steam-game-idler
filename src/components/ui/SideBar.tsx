@@ -70,6 +70,12 @@ export default function SideBar(): ReactElement {
       icon: TbGift,
     },
     {
+      id: 'bulk-appid-idle',
+      page: 'bulk-appid-idle',
+      title: 'Bulk AppId Idle',
+      icon: TbGift,
+    },
+    {
       id: 'card-farming',
       page: 'customlists/card-farming',
       title: t('common.cardFarming'),
